@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Canteen Ordering System</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+<header>
+  <h1>🍴 Campus Canteen</h1>
+  
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#variables">Variables</a>
+  <a href="#functions">Functions</a>
+  <a href="#events">Events</a>
+  <a href="#triggers">Event Triggers</a>
+  <a href="#popups">Popup Boxes</a>
+  <a href="#menu">Food Menu</a>
+</nav>
+
+<main>
+<section id="home">
+  <h2>Welcome to Campus Canteen</h2>
+  <p>Explore the JavaScript concepts and order your favourite food.</p>
+  <button onclick="welcome()">Welcome </button>
+</section>
+
+<section id="variables">
+  <h2>1. JavaScript Variables and Scope</h2>
+  <p>Variables are named containers used to store data. JavaScript provides var, let and const.</p>
+  <button onclick="exploreVariables()">Explore Variables</button>
+  <h3>Types of Scope</h3>
+  <button onclick="globalScope()">Global Scope</button>
+  <button onclick="functionScope()">Function Scope</button>
+  <button onclick="blockScope()">Block Scope</button>
+  <button onclick="lexicalScope()">Lexical Scope</button>
+  <p id="variableOutput" class="output">Click a button to see the result.</p>
+</section>
+
+<section id="functions">
+  <h2>2. JavaScript Functions</h2>
+  <p>A function is a reusable block of code designed to perform a particular task.</p>
+  <button onclick="functionDeclaration()">Function Declaration</button>
+  <button onclick="functionExpression()">Function Expression</button>
+  <button onclick="arrowFunction()">Arrow Function</button>
+  <button id="anonymousBtn">Anonymous Function</button>
+  <button onclick="runIIFE()">IIFE</button>
+  <h3>Parameters and Return Values</h3>
+  <button onclick="parameterFunction()">With Parameters</button>
+  <button onclick="noParameterFunction()">Without Parameters</button>
+  <button onclick="returnFunction()">With Return Value</button>
+  <button onclick="noReturnFunction()">Without Return Value</button>
+  <p id="functionOutput" class="output">Click a button to see the result.</p>
+</section>
+
+<section id="events">
+  <h2>3. JavaScript Events</h2>
+  <h3>Mouse Events</h3>
+  <button id="mouseBtn">Move, click or double-click me</button>
+  <p id="mouseOutput" class="output">Mouse event results appear here.</p>
+  <h3>Keyboard Events</h3>
+  <input type="text" id="keyboardInput" placeholder="Type something here">
+  <p id="keyboardOutput" class="output">Keyboard event results appear here.</p>
+  <h3>Form Events</h3>
+  <form id="testForm">
+    <input type="text" id="studentName" placeholder="Enter student name" required>
+    <button type="submit">Submit Form</button>
+  </form>
+  <p id="formOutput" class="output">Form event results appear here.</p>
+</section>
+
+<section id="triggers">
+  <h2>4. JavaScript Event Triggers and Handling</h2>
+  <button onclick="inlineEvent()">Inline Event</button>
+  <button id="domBtn">DOM Event Property</button>
+  <button id="triggerBtn">Add Event Listener</button>
+  <button onclick="removeEvent()">Remove Event Listener</button>
+  <h3>Programmatically Trigger Events</h3>
+  <button id="actualCartBtn">Add Test Item</button>
+  <button onclick="autoAdd()">Auto Add to Cart</button>
+  <button onclick="dispatchCartEvent()">Dispatch Event</button>
+  <button onclick="customEvent()">Generate Custom Event</button>
+  <p id="triggerOutput" class="output">Event trigger results appear here.</p>
+</section>
+
+<section id="popups">
+  <h2>5. JavaScript Popup Boxes</h2>
+  <button onclick="alertBox()">Alert Box</button>
+  <button onclick="confirmBox()">Confirm Order</button>
+  <button onclick="promptBox()">Enter Customer Name</button>
+  <p id="popupOutput" class="output">Popup results appear here.</p>
+</section>
+
+<section id="menu">
+  <h2>6. Food Menu</h2>
+  <p>Search for food and add items to your shopping cart.</p>
+  <input type="search" id="searchFood" placeholder="Search food items...">
+  <div class="food-container" id="foodContainer">
+    <article class="food-card" data-name="Veg Fried Rice">
+      <h3>Veg Fried Rice</h3><p>Price: ₹80</p>
+      <button onclick="addToCart('Veg Fried Rice', 80)">Add to Cart</button>
+    </article>
+    <article class="food-card" data-name="Chicken Biryani">
+      <h3>Chicken Biryani</h3><p>Price: ₹150</p>
+      <button onclick="addToCart('Chicken Biryani', 150)">Add to Cart</button>
+    </article>
+    <article class="food-card" data-name="Masala Dosa">
+      <h3>Masala Dosa</h3><p>Price: ₹60</p>
+      <button onclick="addToCart('Masala Dosa', 60)">Add to Cart</button>
+    </article>
+    <article class="food-card" data-name="Sandwich">
+      <h3>Sandwich</h3><p>Price: ₹50</p>
+      <button onclick="addToCart('Sandwich', 50)">Add to Cart</button>
+    </article>
+    <article class="food-card" data-name="Fresh Juice">
+      <h3>Fresh Juice</h3><p>Price: ₹40</p>
+      <button onclick="addToCart('Fresh Juice', 40)">Add to Cart</button>
+    </article>
+    <article class="food-card" data-name="Poori">
+      <h3>Poori</h3><p>Price:₹30</p>
+      <button onclick="addToCart('Poori', 30)">Add to cart </button>
+    </article>
+    <article class="food-card" data-name="Chicken fried rice">
+      <h3>Chicken fried rice</h3><p>Price:₹70</p>
+      <button onclick="addToCart('Chicken fried rice', 70)">Add to cart </button>
+    </article>
+    <article class="food-card" data-name="Chicken Noodles">
+      <h3>Chicken Noodles</h3><p>Price:₹70</p>
+      <button onclick="addToCart('Chicken Noodles', 70)">Add to cart </button>
+    </article>
+    <article class="food-card" data-name="Chicken Manchuria">
+      <h3>Chicken Manchuria</h3><p>Price:₹100</p>
+      <button onclick="addToCart('Chicken Manchuria', 100)">Add to cart </button>
+    </article>
+    <article class="food-card" data-name="Veg Manchuria">
+      <h3>Veg Manchuria</h3><p>Price:₹70</p>
+      <button onclick="addToCart('Veg Manchuria, 70)">Add to cart </button>
+    </article>
+  </div>
+  <h3> Sancks </h3>
+    <section id="Snacks" class="food-container">
+    <article class="food-card" data-name="Egg Puff">
+      <h3>Egg Puff</h3><p>Price:₹20</p>
+      <button onclick="addToCart('Egg Puff', 20)">Add to cart </button>
+    </article>
+    <article class="food-card" data-name="Samosa">
+      <h3>Samosa</h3><p>Price:₹5</p>
+      <button onclick="addToCart('Samosa', 5)">Add to cart </button>
+    </article>
+    <article class="food-card" data-name="Potato Rolls">
+      <h3>Potato Rolls</h3><p>Price:₹65</p>
+      <button onclick="addToCart('Potato Rolls', 65)">Add to cart </button>
+    </article>
+    <article class="food-card" data-name="Veg Puff">
+      <h3>Veg Puff</h3><p>Price:₹20</p>
+      <button onclick="addToCart('Veg Puff', 20)">Add to cart </button>
+ </article>
+      <article class="food-card" data-name="Pani puri">
+      <h3>Pani Puri</h3><p>Price:₹25</p>
+      <button onclick="addToCart('Pani Puri', 25)">Add to cart </button>
+    </article>
+    <article class="food-card" data-name="French Fries">
+      <h3>French Fries</h3><p>Price:₹80</p>
+      <button onclick="addToCart('French fries', 80)">Add to cart </button>
+    </article>
+    </section>
+
+    <h2>Hot Drinks</h2>
+    <section id="Hot Drinks" class="food-container">
+      <article class="food-card" data-name="Tea">
+      <h3>Tea</h3><p>Price:₹15</p>
+      <button onclick="addToCart('Tea', 15)">Add to cart </button>
+    </article>
+    <article class="food-card" data-name="Coffee">
+      <h3>Coffee</h3><p>Price:₹30</p>
+      <button onclick="addToCart('Coffee', 30)">Add to cart </button>
+    </article>
+    <article class="food-card" data-name="Boost">
+      <h3>Boost</h3><p>Price:₹25</p>
+      <button onclick="addToCart('Boost', 25)">Add to cart </button>
+    </article>
+    <article class="food-card" data-name="Horlicks">
+      <h3>Horlicks</h3><p>Price:₹20</p>
+      <button onclick="addToCart('Horlicks', 20)">Add to cart </button> 
+    </article>
+    <article class="food-card" data-name="Ginger Tea">
+      <h3>Ginger Tea</h3><p>Price:₹20</p>
+      <button onclick="addToCart('Ginger Tea', 20)">Add to cart </button>
+    </article>
+  </section>
+    <h2> Cool Drinks</h2>
+    <section id="cool drinks" class="food-container">
+    <article class="food-card" data-name="Lemon Soda">
+      <h3>Lemon Soda</h3><p>Price:₹20</p>
+      <button onclick="addToCart('Lemon Soda', 20)">Add to cart </button>
+    </article>
+    <article class="food-card" data-name="Lemon Soda">
+      <h3>Grapes Juice</h3><p>Price:₹30</p>
+      <button onclick="addToCart('Grapes juice', 30)">Add to cart </button>
+    </article>
+    <article class="food-card" data-name="Lemon Soda">
+      <h3>Orange Juice</h3><p>Price:₹30</p>
+      <button onclick="addToCart('Orange Juice', 30)">Add to cart </button>
+    </article>
+    <article class="food-card" data-name="Lemon Soda">
+      <h3>Watermelon Juice</h3><p>Price:₹30</p>
+      <button onclick="addToCart('watermelon Juice', 30)">Add to cart </button>
+    </article>
+  </section>
+    
+
+  <h2>🛒 Shopping Cart</h2>
+  <div id="cart" ><p>Your cart is empty.</p></div>
+  <div class="bill">
+    <p>Subtotal: ₹<span id="subtotal">0.00</span></p>
+    <p>GST (5%): ₹<span id="gst">0.00</span></p>
+    <p>Discount (10%): ₹<span id="discount">0.00</span></p>
+    <h3>Final Total: ₹<span id="finalTotal">0.00</span></h3>
+    <button onclick="placeOrder()">Place Order</button>
+    <button class="secondary" onclick="clearCart()">Clear Cart</button>
+  </div>
+</section>
+</main>
+
+<footer><p>© 2026 Campus Canteen </p></footer>
+</body>
+</html>
